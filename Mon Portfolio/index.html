@@ -1,153 +1,91 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
-    <!-- 1. Encodage et Viewport -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- 2. Titre et SEO -->
-    <title>Coulibaly Mamadou | Développeur Web & Mobile</title>
-    <meta name="description" content="Portfolio de Coulibaly Mamadou, Développeur Web & Mobile passionné par la création d'expériences web modernes, rapides et performantes.">
-    <link rel="canonical" href="https://www.coulydigital.com/">
-
-    <!-- 3. Typography: Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <!-- 4. Feuilles de style (CSS) -->
-    <link rel="stylesheet" href="style.css">
-
-    <!-- 5. Favicons -->
-    <link rel="icon" href="/favicon.ico" sizes="any">
-    <link rel="icon" href="/icon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-
-    <!-- 6. Open Graph / Social Media -->
-    <meta property="og:title" content="Coulibaly Mamadou | Développeur Web & Mobile">
-    <meta property="og:description" content="Découvrez mes projets, compétences et réalisations en développement Web & Mobile.">
-    <meta property="og:image" content="image/img-2.png">
-    <meta property="og:url" content="https://www.coulydigital.com/">
-    <meta property="og:type" content="website">
-
-    <!-- 7. Scripts (Chargé proprement avec defer) -->
-    <script src="main.js" defer></script>
+    <link rel="stylesheet" href="">
+    <title>Coulibaly Mamadou</title>
 </head>
 <body>
-
-    <!-- EN-TÊTE / NAVIGATION -->
-    <header class="header">
+    <header>
         <div class="logo">
-            <a href="#">Couly<span>.Digital</span></a>
+            <span>Couly <div><span>.Digital</span></div></span>
         </div>
-
-        <nav class="nav-menu">
-            <ul class="nav-list">
-                <li><a href="#" class="active" data-i18n="nav_accueil">Accueil</a></li>
-                <li><a href="Apropos.html" data-i18n="nav_apropos">À propos</a></li>
-                <li><a href="compétence.html" data-i18n="nav_competences">Compétences</a></li>
-                <li><a href="projet.html" data-i18n="nav_projets">Projets</a></li>
-                <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+        <nav class="menu">
+            <ul>
+                <li><a href="#">Accuiel</a></li>
+                <li><a href="apropos.html">A propos</a></li>
+                <li><a href="compétence.html">Compétence</a></li>
+                <li><a href="projet.html">Projet</a></li>
+                <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
-
-        <!-- Sélecteur de langue -->
-        <div class="language-selector">
-            <span class="globe-icon">🌐</span>
-            <select id="lang-select" name="langues" aria-label="Sélectionner la langue">
-                <option value="fr">FR</option>
-                <option value="en">EN</option>
-                <option value="es">ES</option>
-            </select>
+        <div class="image-ordi">
+            <img src="" alt="image">
         </div>
     </header>
-
     <main>
-        <!-- SECTION HERO / ACCUEIL -->
-        <section class="hero-section" id="accueil">
-            <div class="hero-container">
-                
-                <!-- Colonne Texte -->
-                <div class="hero-content">
+        <!--section d'info d'accueil-->
+        <section class="section-info">
+            <div class="contenu-info">
+
+                <!--colone de texte et boutons-->
+                <div class="texte-info">
                     <div class="badge">
-                        <span class="badge-dot"></span>
-                        <span data-i18n="hero_hello">Bonjour, je suis</span>
+                        <span badge-do></span>
+                        <span>Bonjour,je suis</span>
+                    </div>
+                    <h1 class="info-titre">Coulibaly <span>Mamadou</span></h1>
+                    <h2>Développeur Web & Mobile</h2>
+                    <p>Je conçois et développe des applications web et 
+                        mobiles modernes, rapides et intuitives. Passionné par le code
+                         propre, l'ergonomie et l'innovation numérique.
+                        Je suis a la recherche d'une alternance pour dévenir software ingineer. </p>
+                    
+                    <!--boutons-->
+                    <div class="button">
+                        <a href="">Voir mes projets</a>
+                        <a href="">Me contacter</a>
                     </div>
 
-                    <h1 class="hero-title">Coulibaly <span>Mamadou</span></h1>
-                    <h2 class="hero-subtitle" data-i18n="accueil_titre">
-                        Développeur Web & Mobile
-                    </h2>
+                    <!--Réseaux sociaux-->
+                    <div class="réseaux">
+                        <ul>
+                            <li>
+                                <a href="">
+                                    <img src="" alt="">
+                                </a>
+                            </li>
+                            <li>
+                                <a href="">
+                                    <img src="" alt="">
+                                </a>
+                            </li>
+                            <li>
+                                <a href="">
+                                    <img src="" alt="">
+                                </a>
+                            </li>
+                            <li>
+                                <a href="">
+                                    <img src="" alt="">
+                                </a>
+                            </li>
+                        </ul>
 
-                    <p class="hero-description" data-i18n="accueil_texte">
-                        Je conçois et développe des applications web et mobiles modernes, rapides et intuitives. Passionné par le code propre, l'ergonomie et l'innovation numérique.
-                    </p>
+                    </div>
+                </div>
 
-                    <div class="hero-buttons">
-                        <a href="projet.html" class="btn btn-primary" data-i18n="btn_projets">Voir mes projets</a>
-                        <a href="contact.html" class="btn btn-outline" data-i18n="btn_contact">Me contacter</a>
+                <!--ma photo qui flotte-->
+                <div class="content-photo">
+                    <div class="photo-glow"></div>
+                    <div class="cadre-photo">
+                        <img src="" alt="">
                     </div>
                 </div>
 
-                <!-- Colonne Photo / Visuel -->
-                <div class="hero-image-wrapper">
-                    <div class="profile-glow"></div>
-                    <div class="profile-card">
-                        <img src="image/473D2038-9200-4A72-A7B0-926BFE742E90.png" alt="Photo de Coulibaly Mamadou" class="profile-img">
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- SECTIONS -->
-        <section id="a-propos" class="section">
-            <div class="section-container">
-                <h2 class="section-title" data-i18n="about_title">À propos de moi</h2>
-                <p class="section-subtitle" data-i18n="about_subtitle">Développeur passionné par la résolution de problèmes et la création d'expériences numériques sur mesure.</p>
-            </div>
-        </section>
-
-        <section id="competences" class="section alt-bg">
-            <div class="section-container">
-                <h2 class="section-title" data-i18n="skills_title">Mes Compétences</h2>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <h3 data-i18n="skill_frontend_title">Développement Frontend</h3>
-                        <p data-i18n="skill_frontend_desc">HTML5, CSS3, JavaScript, React</p>
-                    </div>
-                    <div class="skill-card">
-                        <h3 data-i18n="skill_mobile_title">Développement Mobile</h3>
-                        <p data-i18n="skill_mobile_desc">React Native / Mobile Responsive</p>
-                    </div>
-                    <div class="skill-card">
-                        <h3 data-i18n="skill_ui_title">UI/UX & Design</h3>
-                        <p data-i18n="skill_ui_desc">Figma, Maquetage & Prototypage Web</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="projets" class="section">
-            <div class="section-container">
-                <h2 class="section-title" data-i18n="projects_title">Projets Récents</h2>
-                <p class="section-subtitle" data-i18n="projects_subtitle">Découvrez quelques-unes de mes réalisations web et mobiles.</p>
-            </div>
-        </section>
-
-        <section id="contact" class="section alt-bg">
-            <div class="section-container">
-                <h2 class="section-title" data-i18n="contact_title">Me Contacter</h2>
-                <p class="section-subtitle" data-i18n="contact_subtitle">Un projet en tête ? N'hésitez pas à me contacter pour en discuter !</p>
             </div>
         </section>
     </main>
-
-    <!-- PIED DE PAGE -->
-    <footer class="footer">
-        <div class="footer-container">
-            <p data-i18n="footer_copy">© 2026 Coulibaly Mamadou — Tous droits réservés.</p>
-        </div>
-    </footer>
 </body>
 </html>
