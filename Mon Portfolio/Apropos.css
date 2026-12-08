@@ -1,0 +1,101 @@
+body{
+    background-color: black;
+    color: white;
+}
+
+/* ==========================================================================
+   STRUCTURE DE LA SECTION
+   ========================================================================== */
+.section {
+    padding: 90px 8%;
+}
+
+.section-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.section-title span {
+    color: var(--accent-primary);
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    margin-bottom: 50px;
+}
+
+/* ==========================================================================
+   MISE EN PAGE "À PROPOS" (Texte + Statistiques)
+   ========================================================================== */
+.about-wrapper {
+    display: grid;
+    /* Le texte prend un peu plus de place (1.5) que les stats (1) */
+    grid-template-columns: 1.5fr 1fr; 
+    gap: 60px;
+    align-items: center;
+}
+
+/* ----- PARTIE GAUCHE (Texte) ----- */
+.about-text p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* ----- PARTIE DROITE (Statistiques) ----- */
+.about-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.stat-box {
+    background: var(--bg-card);
+    padding: 30px 20px;
+    border-radius: var(--radius-md);
+    text-align: center;
+    border: 1px solid var(--border-color);
+    transition: transform var(--transition-fast);
+}
+
+.stat-box:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-primary);
+    background: rgba(139, 92, 246, 0.05);
+}
+
+.stat-number {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: var(--accent-primary);
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text-main);
+}
+
+/* ==========================================================================
+   ADAPTATION MOBILE
+   ========================================================================== */
+@media screen and (max-width: 992px) {
+    .about-wrapper {
+        grid-template-columns: 1fr; /* Le texte et les stats s'empilent */
+        gap: 40px;
+    }
+    
+    .about-text p {
+        text-align: justify;
+    }
+}
